@@ -68,7 +68,7 @@
     sending: { uk: 'Надсилаємо…', de: 'Wird gesendet…' },
     fail: { uk: 'Не вдалося надіслати. Спробуйте ще раз або напишіть на info@zuik.at.', de: 'Senden fehlgeschlagen. Bitte erneut versuchen oder an info@zuik.at schreiben.' },
     required: { uk: 'Заповніть обов’язкові поля та позначте згоди.', de: 'Bitte Pflichtfelder ausfüllen und Zustimmungen ankreuzen.' },
-    email: { uk: 'Перевірте e-mail.', de: 'Bitte E-Mail prüfen.' },
+    email: { uk: 'Перевірте e-mail: лише латинські літери, без пробілів, наприклад name@gmail.com.', de: 'Bitte E-Mail prüfen: nur lateinische Buchstaben, ohne Leerzeichen, z. B. name@gmail.com.' },
     askOk: { uk: 'Дякуємо! Ми відповімо на ваш e-mail протягом 2 робочих днів.', de: 'Danke! Wir antworten innerhalb von 2 Werktagen per E-Mail.' },
     askEmail: { uk: 'Вкажіть e-mail, щоб ми могли відповісти.', de: 'Bitte geben Sie Ihre E-Mail für die Antwort an.' },
     noEvent: { uk: 'Анонс наступної події — незабаром', de: 'Die nächste Veranstaltung wird bald angekündigt' },
@@ -127,7 +127,7 @@
       return r.text().then(function (t) { try { return JSON.parse(t); } catch (e) { return {}; } });
     });
   }
-  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var emailRe = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
 
   var joinF = $('#joinF');
   if (joinF) joinF.addEventListener('submit', function (e) {
