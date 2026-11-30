@@ -156,3 +156,5 @@ body.drawer-open .drawer{transform:none}
 .event-card .ev-seats b{display:block;margin-top:4px;color:var(--yellow)}
 .drawer .seat-note{background:var(--soft);border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.5;margin:-6px 0 18px}
 .drawer .seat-note b{display:block;margin-top:4px;color:var(--blue)}
+.event-card .ev-note{margin:10px 0 0;font-size:14px;font-weight:600;background:var(--yellow);color:var(--ink);border-radius:10px;padding:8px 12px}
+.event-card .ev-list{margin:6px 0 0;padding-left:20px;font-size:14.5px;line-height:1.55}

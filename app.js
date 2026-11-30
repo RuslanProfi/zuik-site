@@ -11,14 +11,28 @@
   var EVENTS = [
     { start: '2026-12-02T18:00:00+01:00', end: '2026-12-02T20:30:00+01:00',
       kicker: { uk: 'Анонс · офлайн · безкоштовно', de: 'Ankündigung · vor Ort · kostenlos' },
-      uk: { title: 'Робота в Австрії: з чого почати — перша офлайн-зустріч ZUIK', meta: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien · гість: фінансовий консультант Анатолій Матвійчук',
-        desc: 'Запрошуємо на першу офлайн-зустріч спільноти ZUIK. Поговоримо про роботу в Австрії: як знайти своє місце на ринку праці, розвиватися у професії та відкрити власну справу (Gewerbe). Поділимося досвідом і разом обговоримо плани спільноти на 2027 рік. Гість зустрічі — фінансовий консультант Анатолій Матвійчук: відповість на запитання про фінанси та податки. Участь безкоштовна, кількість місць обмежена.' },
-      de: { title: 'Arbeit in Österreich: der Einstieg – erstes Treffen von ZUIK vor Ort', meta: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien · Gast: Finanzberater Anatolij Matwijtschuk',
-        desc: 'Wir laden zum ersten Treffen der ZUIK-Gemeinschaft vor Ort ein. Wir sprechen über Arbeit in Österreich: den eigenen Platz am Arbeitsmarkt finden, sich beruflich weiterentwickeln und ein Gewerbe gründen. Wir teilen Erfahrungen und besprechen gemeinsam die Pläne der Gemeinschaft für 2027. Gast: Finanzberater Anatolij Matwijtschuk beantwortet Fragen zu Finanzen und Steuern. Die Teilnahme ist kostenlos, die Plätze sind begrenzt (Veranstaltung auf Ukrainisch).' },
-      reg: { id: '2026-12-02', cap: 30, place: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien' },
+      uk: { title: 'Rot-Weiß-Rot – Karte: практичний воркшоп ZUIK × MyPaperWork', meta: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien · спільно з MyPaperWork',
+        note: 'Тему зустрічі 02.12 змінено. Зустріч «Робота в Австрії» перенесено на 07.12 — див. нижче.',
+        desc: 'Практичне заняття: крок за кроком розберемо шлях до Rot-Weiß-Rot – Karte. Програма:',
+        list: ['Шлях до карти — які є варіанти і з чого почати.', 'Документи по списку — пройдемося по кожному пункту: що потрібно, де отримати і як підготувати.', 'Відповіді на запитання — розберемо ваші ситуації.', 'Нетворкінг — знайомство та спілкування.'] },
+      de: { title: 'Rot-Weiß-Rot – Karte: Praxis-Workshop ZUIK × MyPaperWork', meta: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien · gemeinsam mit MyPaperWork',
+        note: 'Das Thema am 02.12. hat sich geändert. Das Treffen „Arbeit in Österreich“ wurde auf den 07.12. verschoben – siehe unten.',
+        desc: 'Praxis-Workshop: Schritt für Schritt zur Rot-Weiß-Rot – Karte (Veranstaltung auf Ukrainisch). Programm:',
+        list: ['Der Weg zur Karte – welche Möglichkeiten es gibt und wie man beginnt.', 'Dokumente nach Liste – was benötigt wird, wo man es bekommt und wie man es vorbereitet.', 'Fragen und Antworten – wir besprechen Ihre Situationen.', 'Networking – Kennenlernen und Austausch.'] },
+      reg: { id: '2026-12-02-rwr', cap: 30, place: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien' },
       map: 'https://maps.app.goo.gl/YkH2ciVM7ANwJZ3P8',
       link: 'https://drive.google.com/drive/folders/1ix82Sftkqw_zUFfH2uPwGj5_PEVEW9L2',
       linkLabel: { uk: 'Фото · матеріали', de: 'Fotos · Materialien' } },
+    { start: '2026-12-07T18:00:00+01:00', end: '2026-12-07T20:30:00+01:00',
+      kicker: { uk: 'Перенесено з 02.12 · офлайн · безкоштовно', de: 'Verschoben vom 02.12. · vor Ort · kostenlos' },
+      uk: { title: 'Робота в Австрії: з чого почати — офлайн-зустріч ZUIK', meta: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien · гість: фінансовий консультант Анатолій Матвійчук',
+        note: 'Зустріч перенесено з 02.12 на 07.12. Якщо ви реєструвалися на 02.12 — ваше місце збережено, підтвердіть участь за посиланням у листі.',
+        desc: 'Поговоримо про роботу в Австрії: як знайти своє місце на ринку праці, розвиватися у професії та відкрити власну справу (Gewerbe). Поділимося досвідом і разом обговоримо плани спільноти на 2027 рік. Гість зустрічі — фінансовий консультант Анатолій Матвійчук: відповість на запитання про фінанси та податки. Участь безкоштовна.' },
+      de: { title: 'Arbeit in Österreich: der Einstieg – Treffen von ZUIK vor Ort', meta: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien · Gast: Finanzberater Anatolij Matwijtschuk',
+        note: 'Das Treffen wurde vom 02.12. auf den 07.12. verschoben. Wenn Sie sich für den 02.12. angemeldet haben, bleibt Ihr Platz erhalten – bitte bestätigen Sie die Teilnahme über den Link in der E-Mail.',
+        desc: 'Wir sprechen über Arbeit in Österreich: den eigenen Platz am Arbeitsmarkt finden, sich beruflich weiterentwickeln und ein Gewerbe gründen. Wir teilen Erfahrungen und besprechen die Pläne der Gemeinschaft für 2027. Gast: Finanzberater Anatolij Matwijtschuk beantwortet Fragen zu Finanzen und Steuern. Die Teilnahme ist kostenlos (Veranstaltung auf Ukrainisch).' },
+      reg: { id: '2026-12-07', cap: 30, place: 'Stadtraum Mitte 15, Rustensteg 1, 1150 Wien' },
+      map: 'https://maps.app.goo.gl/YkH2ciVM7ANwJZ3P8' },
     { start: '2026-11-20T18:00:00+01:00', end: '2026-11-20T19:00:00+01:00',
       uk: { title: 'Вебінар «Grundversorgung: чому вимагають повернути гроші і як цього уникнути»', meta: 'Онлайн · Google Meet · спікер: адвокат Андрій Іванський (Rechtsanwaltskammer Wien)' },
       de: { title: 'Webinar „Grundversorgung: Warum Geld zurückgefordert wird und wie man das vermeidet“', meta: 'Online · Google Meet · Referent: Andrij Iwanskyj (Rechtsanwaltskammer Wien)' },
@@ -178,7 +192,8 @@
   function viennaParts(iso) { var d = new Date(iso); return { day: d.toLocaleDateString('de-AT', { timeZone: 'Europe/Vienna', day: '2-digit' }), mon: MONTHS[lang][+d.toLocaleDateString('en-GB', { timeZone: 'Europe/Vienna', month: 'numeric' }) - 1], time: d.toLocaleTimeString('de-AT', { timeZone: 'Europe/Vienna', hour: '2-digit', minute: '2-digit' }) }; }
   function eventCard(ev, full) {
     var p = viennaParts(ev.start), x = L(ev);
-    var extra = full ? (x.desc ? '<p class="ev-desc">' + esc(x.desc) + '</p>' : '') +
+    var extra = full ? (x.note ? '<p class="ev-note">' + esc(x.note) + '</p>' : '') + (x.desc ? '<p class="ev-desc">' + esc(x.desc) + '</p>' : '') +
+      (x.list ? '<ol class="ev-list">' + x.list.map(function (li) { return '<li>' + esc(li) + '</li>'; }).join('') + '</ol>' : '') +
       (ev.map ? '<p class="ev-links"><a href="' + esc(ev.map) + '" target="_blank" rel="noopener">' + (lang === 'de' ? 'Route auf Google Maps ↗' : 'Маршрут на Google Maps ↗') + '</a></p>' : '') : '';
     return '<div class="event-card' + (full ? ' full' : '') + '"><div class="date">' + p.day + '<small>' + p.mon + '</small></div><div class="body"><div class="kicker">' + L(ev.kicker || MSG.online) + '</div><h3>' + esc(x.title) + '</h3><p>' + viennaDate(ev.start) + ', ' + p.time + ' · ' + esc(x.meta) + '</p>' + extra +
       (ev.reg ? '<p class="ev-seats">' + seatsText(ev) + '</p>' : '') + '</div>' +
